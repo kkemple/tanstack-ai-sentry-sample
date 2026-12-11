@@ -1,0 +1,4 @@
+# .sentryclirc
+[defaults]
+org = your-org
+project = your-project
