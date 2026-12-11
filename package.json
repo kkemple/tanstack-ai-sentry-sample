@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc",
-    "start": "node --enable-source-maps --env-file-if-exists=.env --import ./dist/instrument.js ./dist/server.js"
+    "start": "node --enable-source-maps --env-file-if-exists=.env --import ./dist/instrument.js ./dist/server.js",
+    "start:prod": "node --env-file-if-exists=.env --import ./dist/instrument.js ./dist/server.js"
   },
   "keywords": [],
   "author": "",
